@@ -1,0 +1,34 @@
+{
+    "country": "Netherlands",
+    "laws": [
+        {
+            "title": "NIS2 Directive (EU)",
+            "description": "Cybersecurity legislation requiring operators and essential service providers to implement security controls.",
+            "link": "https://english.ncsc.nl"
+        }
+    ],
+    "portals": [
+        {
+            "name": "National Cyber Security Centre (NCSC)",
+            "features": [
+                "Incident response",
+                "Guidelines and publications",
+                "Research collaboration",
+                "24/7 CERT support"
+            ],
+            "link": "https://english.ncsc.nl"
+        }
+    ],
+    "reporting": [
+        {
+            "method": "NCSC CERT Emergency Contact",
+            "link": "https://english.ncsc.nl/contact"
+        }
+    ],
+    "features": [
+        "Research agenda (NCSRA)",
+        "Vulnerability reporting platform",
+        "Security factsheets and guidelines",
+        "NCC-NL innovation program"
+    ]
+}

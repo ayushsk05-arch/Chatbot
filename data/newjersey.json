@@ -1,0 +1,34 @@
+{
+    "country": "New Jersey (USA)",
+    "laws": [
+        {
+            "title": "New Jersey Cybersecurity Regulations",
+            "description": "Includes privacy laws, data security requirements, and cybercrime statutes applicable in NJ.",
+            "link": "https://www.cyber.nj.gov"
+        }
+    ],
+    "portals": [
+        {
+            "name": "NJCCIC – Cybersecurity & Communications Integration Cell",
+            "features": [
+                "Threat alerts",
+                "Cyber incident reporting",
+                "Security advisories",
+                "Public awareness resources"
+            ],
+            "link": "https://www.cyber.nj.gov"
+        }
+    ],
+    "reporting": [
+        {
+            "method": "NJCCIC Cyber Incident Reporting",
+            "link": "https://www.cyber.nj.gov/report"
+        }
+    ],
+    "features": [
+        "ResearchWithNJ academic platform",
+        "Public cybersecurity alerts",
+        "Statewide cyber coordination",
+        "Partnership programs with DHS"
+    ]
+}
